@@ -1,0 +1,5 @@
+mlruns/
+myenv/
+__pycache__/
+*.pyc
+.env
